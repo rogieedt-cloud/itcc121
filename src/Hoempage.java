@@ -33,4 +33,8 @@ public class Hoempage extends JFrame {
             }
         });
     }
+
+    static void main() {
+        new Hoempage();
+    }
 }
